@@ -59,7 +59,10 @@ const pages = (await mapLimit(chosen, 4, async (u) => {
   const p = parsePage(r.final.body || '', u);
   const noindex = p.metas.some((m) => m.key === 'robots' && /noindex/i.test(m.content));
   if (noindex) return null;
-  const title = (meta(p, 'og:title') || p.titles[0] || u).replace(/\s*[|\-–:]\s*[^|\-–:]+$/, '').trim() || p.titles[0];
+  const raw = meta(p, 'og:title') || p.titles[0] || u;
+  // Drop a trailing site name after the last "|", or after a dash with spaces on both sides; keep hyphenated words.
+  const m = raw.match(/^(.*\S)\s*\|\s*[^|]*$/) || raw.match(/^(.*\S)\s+[-–—]\s+.*$/);
+  const title = (m ? m[1] : raw).trim() || p.titles[0];
   return { url: u, title, description: meta(p, 'description') || '' };
 })).filter(Boolean);
 
