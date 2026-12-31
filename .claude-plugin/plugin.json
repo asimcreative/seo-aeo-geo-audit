@@ -1,0 +1,14 @@
+{
+  "name": "seo-aeo-geo-audit",
+  "displayName": "SEO AEO GEO Audit",
+  "version": "1.0.0",
+  "description": "Audits a website for classic SEO, answer engines (AEO) and AI search (GEO), scores each area, ranks the fixes and applies them. 26 skills, 6 commands, 3 subagents and no-key Node scripts.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/seo-aeo-geo-audit/",
+  "repository": "https://github.com/asimcreative/seo-aeo-geo-audit",
+  "license": "MIT",
+  "keywords": ["seo", "seo-audit", "aeo", "geo", "answer-engine-optimization", "generative-engine-optimization", "ai-search", "llms-txt", "robots-txt", "ai-crawlers", "structured-data", "schema-markup", "technical-seo", "agent-skills"]
+}

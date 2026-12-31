@@ -1,0 +1,18 @@
+# Example robots.txt used by the tests
+User-agent: *
+Disallow: /admin/
+Allow: /admin/public/
+Disallow: /*.pdf$
+
+User-agent: GPTBot
+User-agent: CCBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /private/
+
+User-agent: PerplexityBot
+Disallow: /
+
+Sitemap: https://bakery.example.com/sitemap.xml
+Crawl-delay 5

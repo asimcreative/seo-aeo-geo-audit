@@ -1,0 +1,17 @@
+{
+  "name": "seo-aeo-geo-audit",
+  "description": "SEO, AEO and GEO website audit plugin: no-key audit scripts, 26 skills, 6 commands and 3 subagents.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "seo-aeo-geo-audit",
+      "source": "./",
+      "description": "Audits a website for classic SEO, answer engines (AEO) and AI search (GEO), scores each area, ranks the fixes and applies them.",
+      "category": "productivity",
+      "tags": ["seo", "aeo", "geo", "audit", "ai-search", "llms-txt"]
+    }
+  ]
+}

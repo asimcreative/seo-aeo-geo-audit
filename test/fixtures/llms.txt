@@ -1,0 +1,14 @@
+# Example Bakery
+
+> Example Bakery is a hand-made bread bakery in Springfield that delivers before 9 am, six days a week.
+
+Orders close at 8 pm for next-morning delivery.
+
+## Pages
+
+- [Our breads](https://bakery.example.com/breads/): every loaf we bake, with ingredients and allergens
+- [Delivery areas](https://bakery.example.com/delivery/): postcodes and delivery days
+
+## About
+
+- [About the bakers](https://bakery.example.com/about/)

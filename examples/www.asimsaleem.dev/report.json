@@ -1,0 +1,1173 @@
+{
+  "tool": "seo-aeo-geo-audit",
+  "version": "1.0.0",
+  "auditedAt": "2026-12-31T10:04:29.588Z",
+  "input": "https://www.asimsaleem.dev/",
+  "mode": "full",
+  "pages": [
+    {
+      "url": "https://www.asimsaleem.dev/",
+      "requestedUrl": "https://www.asimsaleem.dev/",
+      "status": 200,
+      "redirects": 0,
+      "ttfbMs": 210,
+      "htmlKB": 361,
+      "title": "Muhammad Asim Saleem | Full Stack Software Engineer",
+      "titleLength": 51,
+      "description": "Muhammad Asim Saleem, Software Engineer & Full Stack Developer in Karachi with 9+ years in Laravel, PHP, Vue.js and React. Founder & CEO of Aymeetech.",
+      "descriptionLength": 150,
+      "h1": [
+        "Hi, I'mAsim SaleemFull Stack Developer"
+      ],
+      "words": 2991,
+      "canonical": "https://www.asimsaleem.dev/",
+      "lang": "en",
+      "jsonldTypes": [
+        "WebSite",
+        "Person",
+        "ImageObject",
+        "Organization",
+        "Language",
+        "Country",
+        "PostalAddress",
+        "ContactPoint",
+        "EducationalOrganization",
+        "Occupation",
+        "ProfilePage",
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "Place",
+        "ItemList",
+        "Review",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "images": 20,
+      "imagesMissingAlt": 0,
+      "internalLinks": 29,
+      "externalLinks": 50,
+      "hreflang": 0,
+      "questionHeadings": 1,
+      "findings": 3
+    },
+    {
+      "url": "https://www.asimsaleem.dev/open-source/clean-code-php",
+      "requestedUrl": "https://www.asimsaleem.dev/open-source/clean-code-php",
+      "status": 200,
+      "redirects": 0,
+      "ttfbMs": 65,
+      "htmlKB": 72,
+      "title": "Clean Code PHP: Principles and Best Practices for PHP 8.3 | Asim Saleem",
+      "titleLength": 71,
+      "description": "Clean Code PHP is a free, open-source guide for PHP developers with 61 clean code practices for modern PHP 8.3, each with a one-line rule, a short...",
+      "descriptionLength": 149,
+      "h1": [
+        "Clean Code PHP: Principles and Best Practices for PHP 8.3"
+      ],
+      "words": 619,
+      "canonical": "https://www.asimsaleem.dev/open-source/clean-code-php",
+      "lang": "en",
+      "jsonldTypes": [
+        "WebSite",
+        "Person",
+        "ImageObject",
+        "Organization",
+        "Language",
+        "Country",
+        "PostalAddress",
+        "ContactPoint",
+        "EducationalOrganization",
+        "Occupation",
+        "SoftwareSourceCode",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "images": 1,
+      "imagesMissingAlt": 0,
+      "internalLinks": 17,
+      "externalLinks": 4,
+      "hreflang": 0,
+      "questionHeadings": 6,
+      "findings": 2
+    },
+    {
+      "url": "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+      "requestedUrl": "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+      "status": 200,
+      "redirects": 0,
+      "ttfbMs": 197,
+      "htmlKB": 82,
+      "title": "Docker Laravel Stack: Docker Compose for Laravel 12 and 13 with Nginx, MySQL and Redis",
+      "titleLength": 86,
+      "description": "docker-laravel-stack is a free, open-source Docker Compose setup for Laravel developers that runs PHP-FPM, Nginx, MySQL, Redis, Mailpit, a queue worker...",
+      "descriptionLength": 154,
+      "h1": [
+        "Docker Laravel Stack: Docker Compose for Laravel 12 and 13 with Nginx, MySQL and Redis"
+      ],
+      "words": 676,
+      "canonical": "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+      "lang": "en",
+      "jsonldTypes": [
+        "WebSite",
+        "Person",
+        "ImageObject",
+        "Organization",
+        "Language",
+        "Country",
+        "PostalAddress",
+        "ContactPoint",
+        "EducationalOrganization",
+        "Occupation",
+        "SoftwareSourceCode",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "images": 1,
+      "imagesMissingAlt": 0,
+      "internalLinks": 17,
+      "externalLinks": 4,
+      "hreflang": 0,
+      "questionHeadings": 6,
+      "findings": 2
+    },
+    {
+      "url": "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+      "requestedUrl": "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+      "status": 200,
+      "redirects": 0,
+      "ttfbMs": 210,
+      "htmlKB": 80,
+      "title": "github-repo-backup-script: back up all GitHub repositories of a user or organization",
+      "titleLength": 84,
+      "description": "github-repo-backup-script is a free, open-source Node.js command-line script for developers, teams and organizations that backs up every GitHub repository...",
+      "descriptionLength": 157,
+      "h1": [
+        "github-repo-backup-script: back up all GitHub repositories of a user or organization"
+      ],
+      "words": 702,
+      "canonical": "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+      "lang": "en",
+      "jsonldTypes": [
+        "WebSite",
+        "Person",
+        "ImageObject",
+        "Organization",
+        "Language",
+        "Country",
+        "PostalAddress",
+        "ContactPoint",
+        "EducationalOrganization",
+        "Occupation",
+        "SoftwareSourceCode",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "images": 1,
+      "imagesMissingAlt": 0,
+      "internalLinks": 17,
+      "externalLinks": 4,
+      "hreflang": 0,
+      "questionHeadings": 6,
+      "findings": 2
+    },
+    {
+      "url": "https://www.asimsaleem.dev/open-source/laravel-db-backup-command",
+      "requestedUrl": "https://www.asimsaleem.dev/open-source/laravel-db-backup-command",
+      "status": 200,
+      "redirects": 0,
+      "ttfbMs": 161,
+      "htmlKB": 85,
+      "title": "Laravel DB Backup Command: php artisan db:backup for MySQL, PostgreSQL and SQLite",
+      "titleLength": 81,
+      "description": "Laravel DB Backup Command is a free, open-source package for Laravel 12 and 13 that backs up your database with one artisan command: php artisan db:backup...",
+      "descriptionLength": 157,
+      "h1": [
+        "Laravel DB Backup Command: php artisan db:backup for MySQL, PostgreSQL and SQLite"
+      ],
+      "words": 815,
+      "canonical": "https://www.asimsaleem.dev/open-source/laravel-db-backup-command",
+      "lang": "en",
+      "jsonldTypes": [
+        "WebSite",
+        "Person",
+        "ImageObject",
+        "Organization",
+        "Language",
+        "Country",
+        "PostalAddress",
+        "ContactPoint",
+        "EducationalOrganization",
+        "Occupation",
+        "SoftwareSourceCode",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "images": 1,
+      "imagesMissingAlt": 0,
+      "internalLinks": 17,
+      "externalLinks": 4,
+      "hreflang": 0,
+      "questionHeadings": 10,
+      "findings": 2
+    }
+  ],
+  "site": {
+    "robots": {
+      "url": "https://www.asimsaleem.dev/robots.txt",
+      "status": 200,
+      "error": null,
+      "sitemaps": [
+        "https://www.asimsaleem.dev/sitemap.xml"
+      ],
+      "groups": 10
+    },
+    "sitemap": {
+      "tried": [
+        {
+          "url": "https://www.asimsaleem.dev/sitemap.xml",
+          "status": 200,
+          "kind": "urlset",
+          "locs": 151
+        }
+      ],
+      "urls": 151,
+      "problems": []
+    },
+    "llmsTxt": {
+      "url": "https://www.asimsaleem.dev/llms.txt",
+      "status": 200,
+      "check": {
+        "ok": false,
+        "h1": "Muhammad Asim Saleem",
+        "sections": 5,
+        "links": 0,
+        "problems": [
+          "No markdown links to pages.",
+          "Sections without a link list: Current roles, Selected work, Skills, Open source, Education."
+        ]
+      }
+    },
+    "alternateHost": {
+      "host": "asimsaleem.dev",
+      "status": 200,
+      "finalUrl": "https://www.asimsaleem.dev/",
+      "error": null
+    },
+    "aiBots": [
+      {
+        "token": "Googlebot",
+        "owner": "Google",
+        "kind": "search",
+        "purpose": "Google Search, including its AI features",
+        "docs": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Bingbot",
+        "owner": "Microsoft",
+        "kind": "search",
+        "purpose": "Bing search index",
+        "docs": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "OAI-SearchBot",
+        "owner": "OpenAI",
+        "kind": "search",
+        "purpose": "Shows and links pages in ChatGPT search",
+        "docs": "https://developers.openai.com/api/docs/bots",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "ChatGPT-User",
+        "owner": "OpenAI",
+        "kind": "user",
+        "purpose": "Visits a page when a ChatGPT user asks",
+        "docs": "https://developers.openai.com/api/docs/bots",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "GPTBot",
+        "owner": "OpenAI",
+        "kind": "training",
+        "purpose": "Content that may train OpenAI models",
+        "docs": "https://developers.openai.com/api/docs/bots",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Claude-SearchBot",
+        "owner": "Anthropic",
+        "kind": "search",
+        "purpose": "Improves search results in Claude",
+        "docs": "https://support.claude.com/en/articles/8896518",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Claude-User",
+        "owner": "Anthropic",
+        "kind": "user",
+        "purpose": "Visits a page when a Claude user asks",
+        "docs": "https://support.claude.com/en/articles/8896518",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "ClaudeBot",
+        "owner": "Anthropic",
+        "kind": "training",
+        "purpose": "Content that may train Anthropic models",
+        "docs": "https://support.claude.com/en/articles/8896518",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "PerplexityBot",
+        "owner": "Perplexity",
+        "kind": "search",
+        "purpose": "Shows and links pages in Perplexity answers",
+        "docs": "https://docs.perplexity.ai/guides/bots",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Perplexity-User",
+        "owner": "Perplexity",
+        "kind": "user",
+        "purpose": "Visits a page when a Perplexity user asks (generally ignores robots.txt)",
+        "docs": "https://docs.perplexity.ai/guides/bots",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Google-Extended",
+        "owner": "Google",
+        "kind": "control",
+        "purpose": "Opts out of Gemini training and grounding; Google says it does not affect Search",
+        "docs": "https://developers.google.com/crawling/docs/google-extended",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Applebot",
+        "owner": "Apple",
+        "kind": "search",
+        "purpose": "Spotlight, Siri and Safari search; may also help train Apple models",
+        "docs": "https://support.apple.com/en-us/119829",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Applebot-Extended",
+        "owner": "Apple",
+        "kind": "control",
+        "purpose": "Opts out of training Apple generative models; does not crawl",
+        "docs": "https://support.apple.com/en-us/119829",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "meta-webindexer",
+        "owner": "Meta",
+        "kind": "search",
+        "purpose": "Meta AI search results and citations",
+        "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "meta-externalagent",
+        "owner": "Meta",
+        "kind": "training",
+        "purpose": "Training Meta AI models and indexing",
+        "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "meta-externalfetcher",
+        "owner": "Meta",
+        "kind": "user",
+        "purpose": "Fetches a link when a user asks (may bypass robots.txt)",
+        "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Amzn-SearchBot",
+        "owner": "Amazon",
+        "kind": "search",
+        "purpose": "Search in Alexa and other Amazon products, not training",
+        "docs": "https://developer.amazon.com/amazonbot",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Amzn-User",
+        "owner": "Amazon",
+        "kind": "user",
+        "purpose": "Fetches live pages for a user request",
+        "docs": "https://developer.amazon.com/amazonbot",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Amazonbot",
+        "owner": "Amazon",
+        "kind": "training",
+        "purpose": "Improves Amazon products; may train Amazon models",
+        "docs": "https://developer.amazon.com/amazonbot",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "DuckAssistBot",
+        "owner": "DuckDuckGo",
+        "kind": "search",
+        "purpose": "Real-time fetches for cited DuckDuckGo AI answers, not training",
+        "docs": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "MistralAI-Index",
+        "owner": "Mistral",
+        "kind": "search",
+        "purpose": "Index for Mistral search answers, not training",
+        "docs": "https://docs.mistral.ai/robots",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "MistralAI-User",
+        "owner": "Mistral",
+        "kind": "user",
+        "purpose": "Visits a page for a user request",
+        "docs": "https://docs.mistral.ai/robots",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "MistralAI-Training",
+        "owner": "Mistral",
+        "kind": "training",
+        "purpose": "Training datasets for Mistral models",
+        "docs": "https://docs.mistral.ai/robots",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "CCBot",
+        "owner": "Common Crawl",
+        "kind": "training",
+        "purpose": "Open web dataset that many AI projects train on",
+        "docs": "https://commoncrawl.org/ccbot",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      }
+    ],
+    "botResponse": {
+      "normalStatus": 200,
+      "rows": [
+        {
+          "token": "OAI-SearchBot",
+          "status": 200,
+          "challenge": false,
+          "error": null
+        },
+        {
+          "token": "ChatGPT-User",
+          "status": 200,
+          "challenge": false,
+          "error": null
+        },
+        {
+          "token": "Claude-SearchBot",
+          "status": 200,
+          "challenge": false,
+          "error": null
+        },
+        {
+          "token": "PerplexityBot",
+          "status": 200,
+          "challenge": false,
+          "error": null
+        }
+      ]
+    },
+    "linkSample": {
+      "checked": 20,
+      "broken": []
+    },
+    "pageWeight": {
+      "bytes": 859637,
+      "resourcesFound": 24,
+      "resourcesMeasured": 24,
+      "note": "HTML plus scripts, stylesheets, images and preloads named in the HTML, as transferred. Excludes files loaded later by scripts or CSS (fonts, background images, lazy content)."
+    }
+  },
+  "capped": false,
+  "overall": 98,
+  "areas": {
+    "crawl": {
+      "label": "Crawl and indexing",
+      "weight": 20,
+      "score": 100,
+      "findings": 0,
+      "passes": 11
+    },
+    "onpage": {
+      "label": "Titles, meta and headings",
+      "weight": 12,
+      "score": 97,
+      "findings": 1,
+      "passes": 9
+    },
+    "schema": {
+      "label": "Structured data",
+      "weight": 10,
+      "score": 92,
+      "findings": 2,
+      "passes": 2
+    },
+    "content": {
+      "label": "Content and E-E-A-T signals",
+      "weight": 8,
+      "score": 100,
+      "findings": 0,
+      "passes": 1
+    },
+    "aeo": {
+      "label": "Answer readiness (AEO)",
+      "weight": 10,
+      "score": 100,
+      "findings": 0,
+      "passes": 4
+    },
+    "geo": {
+      "label": "AI search readiness (GEO)",
+      "weight": 15,
+      "score": 97,
+      "findings": 1,
+      "passes": 5
+    },
+    "perf": {
+      "label": "Speed and page weight",
+      "weight": 10,
+      "score": 100,
+      "findings": 0,
+      "passes": 6
+    },
+    "images": {
+      "label": "Images",
+      "weight": 5,
+      "score": 98,
+      "findings": 1,
+      "passes": 1
+    },
+    "links": {
+      "label": "Links",
+      "weight": 7,
+      "score": 100,
+      "findings": 0,
+      "passes": 3
+    },
+    "intl": {
+      "label": "International (hreflang)",
+      "weight": 3,
+      "score": null,
+      "findings": 0,
+      "passes": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "schema.fields",
+      "area": "schema",
+      "severity": "medium",
+      "title": "Structured data is missing required fields",
+      "detail": "Review: reviewRating",
+      "fix": "Add the missing properties with values that are visible on the page, or remove markup for things the page does not show. Required here means required for that rich result in Google's docs.",
+      "skill": "structured-data-by-page-type",
+      "pages": [
+        "https://www.asimsaleem.dev/"
+      ]
+    },
+    {
+      "id": "geo.llms-txt",
+      "area": "geo",
+      "severity": "low",
+      "title": "llms.txt has no markdown link lists",
+      "detail": "No markdown links to pages. Sections without a link list: Current roles, Selected work, Skills, Open source, Education.",
+      "fix": "Serve a markdown file at /llms.txt: \"# Name\", a \"> summary\" line, then \"## Section\" headings with \"- [Page](url): note\" lists. Run scripts/llms-txt.mjs to draft one.",
+      "skill": "llms-txt",
+      "pages": [],
+      "site": true
+    },
+    {
+      "id": "onpage.title",
+      "area": "onpage",
+      "severity": "low",
+      "title": "Title may be cut off in results (71 characters)",
+      "detail": "Clean Code PHP: Principles and Best Practices for PHP 8.3 | Asim Saleem",
+      "fix": "Put the important words first and trim toward 60 characters (heuristic).",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "schema.fields",
+      "area": "schema",
+      "severity": "low",
+      "title": "Structured data is missing recommended fields",
+      "detail": "WebSite: alternateName; Organization: sameAs; Review: datePublished",
+      "fix": "Add recommended properties where the page has the information.",
+      "skill": "structured-data-by-page-type",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "images.formats",
+      "area": "images",
+      "severity": "low",
+      "title": "4 JPEG/PNG/GIF images and no WebP or AVIF",
+      "detail": "",
+      "fix": "Serve WebP or AVIF (with <picture> fallbacks if needed); they are usually much smaller.",
+      "skill": "image-seo",
+      "pages": [
+        "https://www.asimsaleem.dev/"
+      ]
+    },
+    {
+      "id": "geo.training-bots",
+      "area": "geo",
+      "severity": "info",
+      "title": "No AI training opt-outs in robots.txt",
+      "detail": "Allowing or blocking training crawlers is a business choice; it does not affect normal search results.",
+      "fix": "Decide on a policy and run scripts/ai-crawlers.mjs --policy search-only (or open, closed) to draft the rules.",
+      "skill": "robots-txt-ai-crawlers",
+      "pages": [],
+      "site": true
+    },
+    {
+      "id": "aeo.faq",
+      "area": "aeo",
+      "severity": "info",
+      "title": "FAQPage markup no longer earns a Google rich result",
+      "detail": "Google stopped showing FAQ rich results on 2026-05-07.",
+      "fix": "Keep it only if the content is visible and other consumers use it; do not expect a rich result in Google.",
+      "skill": "faq-and-howto",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    }
+  ],
+  "passes": [
+    {
+      "id": "crawl.robots-file",
+      "area": "crawl",
+      "title": "robots.txt found and parses cleanly",
+      "pages": []
+    },
+    {
+      "id": "crawl.sitemap",
+      "area": "crawl",
+      "title": "Sitemap lists 151 URL(s)",
+      "pages": []
+    },
+    {
+      "id": "crawl.https",
+      "area": "crawl",
+      "title": "http:// redirects to https://",
+      "pages": []
+    },
+    {
+      "id": "crawl.host",
+      "area": "crawl",
+      "title": "asimsaleem.dev redirects to www.asimsaleem.dev",
+      "pages": []
+    },
+    {
+      "id": "geo.ai-bots-blocked",
+      "area": "geo",
+      "title": "AI search and answer crawlers are allowed for the start page",
+      "pages": []
+    },
+    {
+      "id": "geo.bot-response",
+      "area": "geo",
+      "title": "AI crawler user agents get the same 200 response",
+      "pages": []
+    },
+    {
+      "id": "links.broken",
+      "area": "links",
+      "title": "20 sampled internal links all work",
+      "pages": []
+    },
+    {
+      "id": "perf.page-weight",
+      "area": "perf",
+      "title": "Page weight about 839 KB from 24 measured resources (estimate)",
+      "pages": []
+    },
+    {
+      "id": "onpage.duplicate-title",
+      "area": "onpage",
+      "title": "Every audited page has its own title",
+      "pages": []
+    },
+    {
+      "id": "onpage.duplicate-description",
+      "area": "onpage",
+      "title": "Every audited page has its own meta description",
+      "pages": []
+    },
+    {
+      "id": "crawl.status",
+      "area": "crawl",
+      "title": "Page answers 200 OK",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "crawl.redirects",
+      "area": "crawl",
+      "title": "No redirects",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "crawl.https",
+      "area": "crawl",
+      "title": "Served over HTTPS",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "crawl.noindex",
+      "area": "crawl",
+      "title": "Indexable (no noindex in meta robots or X-Robots-Tag)",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "crawl.lang",
+      "area": "crawl",
+      "title": "html lang=\"en\"",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "crawl.canonical",
+      "area": "crawl",
+      "title": "Self-referencing absolute canonical",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "onpage.meta-description",
+      "area": "onpage",
+      "title": "Meta description length 150 characters",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "onpage.h1",
+      "area": "onpage",
+      "title": "One H1 with text",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "onpage.heading-order",
+      "area": "onpage",
+      "title": "Heading levels do not skip",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "onpage.viewport",
+      "area": "onpage",
+      "title": "Viewport meta present",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "onpage.charset",
+      "area": "onpage",
+      "title": "Character set declared",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "onpage.open-graph",
+      "area": "onpage",
+      "title": "Open Graph title, description, image and url present",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "onpage.twitter-card",
+      "area": "onpage",
+      "title": "twitter:card=\"summary_large_image\"",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "schema.none",
+      "area": "schema",
+      "title": "2 JSON-LD block(s): WebSite, Person, ImageObject, Organization, Language, Country, PostalAddress, ContactPoint, EducationalOrganization, Occupation, ProfilePage, BreadcrumbList, ListItem, Service, Place, ItemList, Review, FAQPage, Question, Answer",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "schema.parse-error",
+      "area": "schema",
+      "title": "All JSON-LD blocks parse",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "content.thin",
+      "area": "content",
+      "title": "2991 words of text in the HTML",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "aeo.question-headings",
+      "area": "aeo",
+      "title": "1 question-style heading(s)",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "aeo.answer-blocks",
+      "area": "aeo",
+      "title": "1 question heading(s) followed by a short answer paragraph",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "aeo.lists-tables",
+      "area": "aeo",
+      "title": "13 list(s), 0 table(s)",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "aeo.snippet-controls",
+      "area": "aeo",
+      "title": "No snippet restrictions in robots directives",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "geo.entity",
+      "area": "geo",
+      "title": "Person entity with name, url and sameAs",
+      "pages": [
+        "https://www.asimsaleem.dev/"
+      ]
+    },
+    {
+      "id": "geo.name-consistency",
+      "area": "geo",
+      "title": "Site name is consistent across og:site_name and structured data",
+      "pages": [
+        "https://www.asimsaleem.dev/"
+      ]
+    },
+    {
+      "id": "geo.js-dependence",
+      "area": "geo",
+      "title": "Main text is present in the raw HTML",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "perf.ttfb",
+      "area": "perf",
+      "title": "210 ms to first byte (one sample)",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "perf.html-size",
+      "area": "perf",
+      "title": "HTML is 361 KB",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "perf.compression",
+      "area": "perf",
+      "title": "HTML compressed (br)",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "perf.render-blocking",
+      "area": "perf",
+      "title": "No render-blocking external scripts in the <head>",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "perf.image-dimensions",
+      "area": "perf",
+      "title": "Images declare width and height",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "images.alt",
+      "area": "images",
+      "title": "All 20 images have an alt attribute (16 empty, treated as decorative)",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "links.internal-count",
+      "area": "links",
+      "title": "29 internal and 50 external links",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "links.empty-anchor",
+      "area": "links",
+      "title": "Links have descriptive text",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    },
+    {
+      "id": "crawl.robots-blocked",
+      "area": "crawl",
+      "title": "robots.txt allows Googlebot and Bingbot",
+      "pages": [
+        "https://www.asimsaleem.dev/",
+        "https://www.asimsaleem.dev/open-source/clean-code-php",
+        "https://www.asimsaleem.dev/open-source/docker-laravel-stack",
+        "https://www.asimsaleem.dev/open-source/github-repo-backup-script",
+        "https://www.asimsaleem.dev/open-source/laravel-db-backup-command"
+      ]
+    }
+  ],
+  "limits": [
+    "Real rankings, impressions and clicks (use Google Search Console and Bing Webmaster Tools).",
+    "Field Core Web Vitals (LCP, INP, CLS from real users). The speed checks here are one lab sample and HTML hints; use PageSpeed Insights or the Chrome UX Report for field data.",
+    "Content that JavaScript adds after load. The script reads the HTML the server sends, which is also what many AI crawlers are reported to read.",
+    "Whether any AI system actually cites the site. Track that with dated manual checks and referral traffic in analytics.",
+    "Backlinks, search volume, competitors and search intent.",
+    "Whether structured data is eligible for a rich result in a given search. Confirm with the Rich Results Test.",
+    "How a firewall or CDN treats real crawlers. The bot-response test sends the crawler token from this machine's IP; real crawlers come from their own verified IPs."
+  ],
+  "scoring": "Each area starts at 100 and loses points per finding: critical 35, high 18, medium 8, low 3, info 0. A page-level finding counts in full when it affects every audited page and half when it affects one. The overall score is the weighted average of the areas that were checked, capped at 40 while a critical crawl or indexing problem (an error status, noindex, a robots.txt block or a redirect failure) remains. It summarises this script's checks; it does not predict rankings or AI citations."
+}

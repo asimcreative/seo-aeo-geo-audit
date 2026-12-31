@@ -1,0 +1,25 @@
+{
+  "name": "seo-aeo-geo-audit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SEO, AEO and GEO website audit plugin for coding agents, with no-key Node scripts",
+  "type": "module",
+  "bin": {
+    "seo-aeo-geo-audit": "scripts/audit.mjs"
+  },
+  "scripts": {
+    "test": "node scripts/validate.mjs && node scripts/build-docs.mjs --check && node scripts/run-tests.mjs",
+    "validate": "node scripts/validate.mjs",
+    "seo-audit": "node scripts/audit.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "homepage": "https://asimcreative.github.io/seo-aeo-geo-audit/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asimcreative/seo-aeo-geo-audit.git"
+  }
+}

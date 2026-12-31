@@ -1,0 +1,1205 @@
+{
+  "tool": "seo-aeo-geo-audit",
+  "version": "1.0.0",
+  "auditedAt": "2026-12-31T10:04:36.698Z",
+  "input": "https://aymeetech.com/",
+  "mode": "full",
+  "pages": [
+    {
+      "url": "https://aymeetech.com/",
+      "requestedUrl": "https://aymeetech.com/",
+      "status": 200,
+      "redirects": 0,
+      "ttfbMs": 249,
+      "htmlKB": 295,
+      "title": "Aymeetech | Website & Software Development Karachi",
+      "titleLength": 50,
+      "description": "Leading software house in Karachi, Pakistan. We build websites, mobile apps, custom software, and provide graphic design & digital marketing services.",
+      "descriptionLength": 150,
+      "h1": [
+        "Software House in Karachi You Think, We Did."
+      ],
+      "words": 1421,
+      "canonical": "https://aymeetech.com/",
+      "lang": "en",
+      "jsonldTypes": [
+        "WebSite",
+        "SearchAction",
+        "Organization",
+        "LocalBusiness",
+        "ImageObject",
+        "Place",
+        "Country",
+        "PostalAddress",
+        "GeoCoordinates",
+        "ContactPoint",
+        "OpeningHoursSpecification",
+        "QuantitativeValue",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "AggregateRating",
+        "WebPage",
+        "SpeakableSpecification",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "images": 10,
+      "imagesMissingAlt": 0,
+      "internalLinks": 107,
+      "externalLinks": 5,
+      "hreflang": 0,
+      "questionHeadings": 0,
+      "findings": 3
+    },
+    {
+      "url": "https://aymeetech.com/product-photography-malaysia/",
+      "requestedUrl": "https://aymeetech.com/product-photography-malaysia/",
+      "status": 200,
+      "redirects": 0,
+      "ttfbMs": 83,
+      "htmlKB": 142,
+      "title": "Product Photography for Malaysian E-Commerce | Aymeetech | Aymeetech",
+      "titleLength": 68,
+      "description": "Professional product photography for Malaysian e-commerce businesses. Shopee, Lazada, and catalog-ready images at rates below KL studio prices. Delivered digitally.",
+      "descriptionLength": 164,
+      "h1": [
+        "Product Photography for Malaysian E-Commerce"
+      ],
+      "words": 796,
+      "canonical": "https://aymeetech.com/product-photography-malaysia/",
+      "lang": "en",
+      "jsonldTypes": [
+        "WebSite",
+        "SearchAction",
+        "Organization",
+        "LocalBusiness",
+        "ImageObject",
+        "Place",
+        "Country",
+        "PostalAddress",
+        "GeoCoordinates",
+        "ContactPoint",
+        "OpeningHoursSpecification",
+        "QuantitativeValue",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "AggregateRating",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "images": 3,
+      "imagesMissingAlt": 0,
+      "internalLinks": 63,
+      "externalLinks": 4,
+      "hreflang": 0,
+      "questionHeadings": 2,
+      "findings": 5
+    },
+    {
+      "url": "https://aymeetech.com/blog/category/software-development/",
+      "requestedUrl": "https://aymeetech.com/blog/category/software-development/",
+      "status": 200,
+      "redirects": 0,
+      "ttfbMs": 205,
+      "htmlKB": 181,
+      "title": "Software Development Articles | Aymeetech Blog | Aymeetech",
+      "titleLength": 58,
+      "description": "Read expert software development articles, guides, and insights from Aymeetech — Pakistan's trusted software house.",
+      "descriptionLength": 115,
+      "h1": [
+        "Software Development"
+      ],
+      "words": 1268,
+      "canonical": "https://aymeetech.com/blog/category/software-development/",
+      "lang": "en",
+      "jsonldTypes": [
+        "WebSite",
+        "SearchAction",
+        "Organization",
+        "LocalBusiness",
+        "ImageObject",
+        "Place",
+        "Country",
+        "PostalAddress",
+        "GeoCoordinates",
+        "ContactPoint",
+        "OpeningHoursSpecification",
+        "QuantitativeValue",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "AggregateRating",
+        "CollectionPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "images": 3,
+      "imagesMissingAlt": 0,
+      "internalLinks": 94,
+      "externalLinks": 4,
+      "hreflang": 0,
+      "questionHeadings": 2,
+      "findings": 3
+    },
+    {
+      "url": "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+      "requestedUrl": "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+      "status": 200,
+      "redirects": 0,
+      "ttfbMs": 180,
+      "htmlKB": 107,
+      "title": "Internal Linking Strategy Guide: Build a Powerful Site Architecture | Aymeetech Blog | Aymeetech",
+      "titleLength": 96,
+      "description": "Internal linking is one of the most powerful and underutilised SEO tactics. Learn how to build an internal linking strategy that distributes authority and boosts rankings.",
+      "descriptionLength": 171,
+      "h1": [
+        "Internal Linking Strategy Guide: Build a Powerful Site Architecture"
+      ],
+      "words": 621,
+      "canonical": "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+      "lang": "en",
+      "jsonldTypes": [
+        "WebSite",
+        "SearchAction",
+        "Organization",
+        "LocalBusiness",
+        "ImageObject",
+        "Place",
+        "Country",
+        "PostalAddress",
+        "GeoCoordinates",
+        "ContactPoint",
+        "OpeningHoursSpecification",
+        "QuantitativeValue",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "AggregateRating",
+        "BlogPosting",
+        "WebPage",
+        "SpeakableSpecification",
+        "Blog",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "images": 3,
+      "imagesMissingAlt": 0,
+      "internalLinks": 69,
+      "externalLinks": 7,
+      "hreflang": 0,
+      "questionHeadings": 3,
+      "findings": 4
+    },
+    {
+      "url": "https://aymeetech.com/2026/10/16/design-system-creation-guide/",
+      "requestedUrl": "https://aymeetech.com/2026/10/16/design-system-creation-guide/",
+      "status": 200,
+      "redirects": 0,
+      "ttfbMs": 159,
+      "htmlKB": 107,
+      "title": "Design System Creation Guide: Building Consistency at Scale | Aymeetech Blog | Aymeetech",
+      "titleLength": 88,
+      "description": "A practical design system creation guide covering foundations, component libraries, documentation, and governance for scalable product design.",
+      "descriptionLength": 142,
+      "h1": [
+        "Design System Creation Guide: Building Consistency at Scale"
+      ],
+      "words": 589,
+      "canonical": "https://aymeetech.com/2026/10/16/design-system-creation-guide/",
+      "lang": "en",
+      "jsonldTypes": [
+        "WebSite",
+        "SearchAction",
+        "Organization",
+        "LocalBusiness",
+        "ImageObject",
+        "Place",
+        "Country",
+        "PostalAddress",
+        "GeoCoordinates",
+        "ContactPoint",
+        "OpeningHoursSpecification",
+        "QuantitativeValue",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "AggregateRating",
+        "BlogPosting",
+        "WebPage",
+        "SpeakableSpecification",
+        "Blog",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "images": 3,
+      "imagesMissingAlt": 0,
+      "internalLinks": 69,
+      "externalLinks": 7,
+      "hreflang": 0,
+      "questionHeadings": 3,
+      "findings": 3
+    }
+  ],
+  "site": {
+    "robots": {
+      "url": "https://aymeetech.com/robots.txt",
+      "status": 200,
+      "error": null,
+      "sitemaps": [
+        "https://aymeetech.com/sitemap.xml"
+      ],
+      "groups": 9
+    },
+    "sitemap": {
+      "tried": [
+        {
+          "url": "https://aymeetech.com/sitemap.xml",
+          "status": 200,
+          "kind": "urlset",
+          "locs": 305
+        }
+      ],
+      "urls": 305,
+      "problems": []
+    },
+    "llmsTxt": {
+      "url": "https://aymeetech.com/llms.txt",
+      "status": 200,
+      "check": {
+        "ok": false,
+        "h1": "Aymeetech — Software House Karachi, Pakistan",
+        "sections": 9,
+        "links": 0,
+        "problems": [
+          "No markdown links to pages.",
+          "Sections without a link list: Company, Services, How We Work, Key Pages, Service Pages, Blog Categories, Frequently Asked Questions, Social Profiles, RSS Feed."
+        ]
+      }
+    },
+    "alternateHost": {
+      "host": "www.aymeetech.com",
+      "status": 200,
+      "finalUrl": "https://aymeetech.com/",
+      "error": null
+    },
+    "aiBots": [
+      {
+        "token": "Googlebot",
+        "owner": "Google",
+        "kind": "search",
+        "purpose": "Google Search, including its AI features",
+        "docs": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Bingbot",
+        "owner": "Microsoft",
+        "kind": "search",
+        "purpose": "Bing search index",
+        "docs": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "OAI-SearchBot",
+        "owner": "OpenAI",
+        "kind": "search",
+        "purpose": "Shows and links pages in ChatGPT search",
+        "docs": "https://developers.openai.com/api/docs/bots",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "ChatGPT-User",
+        "owner": "OpenAI",
+        "kind": "user",
+        "purpose": "Visits a page when a ChatGPT user asks",
+        "docs": "https://developers.openai.com/api/docs/bots",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "GPTBot",
+        "owner": "OpenAI",
+        "kind": "training",
+        "purpose": "Content that may train OpenAI models",
+        "docs": "https://developers.openai.com/api/docs/bots",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Claude-SearchBot",
+        "owner": "Anthropic",
+        "kind": "search",
+        "purpose": "Improves search results in Claude",
+        "docs": "https://support.claude.com/en/articles/8896518",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Claude-User",
+        "owner": "Anthropic",
+        "kind": "user",
+        "purpose": "Visits a page when a Claude user asks",
+        "docs": "https://support.claude.com/en/articles/8896518",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "ClaudeBot",
+        "owner": "Anthropic",
+        "kind": "training",
+        "purpose": "Content that may train Anthropic models",
+        "docs": "https://support.claude.com/en/articles/8896518",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "PerplexityBot",
+        "owner": "Perplexity",
+        "kind": "search",
+        "purpose": "Shows and links pages in Perplexity answers",
+        "docs": "https://docs.perplexity.ai/guides/bots",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Perplexity-User",
+        "owner": "Perplexity",
+        "kind": "user",
+        "purpose": "Visits a page when a Perplexity user asks (generally ignores robots.txt)",
+        "docs": "https://docs.perplexity.ai/guides/bots",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Google-Extended",
+        "owner": "Google",
+        "kind": "control",
+        "purpose": "Opts out of Gemini training and grounding; Google says it does not affect Search",
+        "docs": "https://developers.google.com/crawling/docs/google-extended",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Applebot",
+        "owner": "Apple",
+        "kind": "search",
+        "purpose": "Spotlight, Siri and Safari search; may also help train Apple models",
+        "docs": "https://support.apple.com/en-us/119829",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Applebot-Extended",
+        "owner": "Apple",
+        "kind": "control",
+        "purpose": "Opts out of training Apple generative models; does not crawl",
+        "docs": "https://support.apple.com/en-us/119829",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "meta-webindexer",
+        "owner": "Meta",
+        "kind": "search",
+        "purpose": "Meta AI search results and citations",
+        "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "meta-externalagent",
+        "owner": "Meta",
+        "kind": "training",
+        "purpose": "Training Meta AI models and indexing",
+        "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "meta-externalfetcher",
+        "owner": "Meta",
+        "kind": "user",
+        "purpose": "Fetches a link when a user asks (may bypass robots.txt)",
+        "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Amzn-SearchBot",
+        "owner": "Amazon",
+        "kind": "search",
+        "purpose": "Search in Alexa and other Amazon products, not training",
+        "docs": "https://developer.amazon.com/amazonbot",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Amzn-User",
+        "owner": "Amazon",
+        "kind": "user",
+        "purpose": "Fetches live pages for a user request",
+        "docs": "https://developer.amazon.com/amazonbot",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "Amazonbot",
+        "owner": "Amazon",
+        "kind": "training",
+        "purpose": "Improves Amazon products; may train Amazon models",
+        "docs": "https://developer.amazon.com/amazonbot",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "DuckAssistBot",
+        "owner": "DuckDuckGo",
+        "kind": "search",
+        "purpose": "Real-time fetches for cited DuckDuckGo AI answers, not training",
+        "docs": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "MistralAI-Index",
+        "owner": "Mistral",
+        "kind": "search",
+        "purpose": "Index for Mistral search answers, not training",
+        "docs": "https://docs.mistral.ai/robots",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "MistralAI-User",
+        "owner": "Mistral",
+        "kind": "user",
+        "purpose": "Visits a page for a user request",
+        "docs": "https://docs.mistral.ai/robots",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "MistralAI-Training",
+        "owner": "Mistral",
+        "kind": "training",
+        "purpose": "Training datasets for Mistral models",
+        "docs": "https://docs.mistral.ai/robots",
+        "allowed": true,
+        "named": false,
+        "rule": "Allow: /"
+      },
+      {
+        "token": "CCBot",
+        "owner": "Common Crawl",
+        "kind": "training",
+        "purpose": "Open web dataset that many AI projects train on",
+        "docs": "https://commoncrawl.org/ccbot",
+        "allowed": true,
+        "named": true,
+        "rule": "Allow: /"
+      }
+    ],
+    "botResponse": {
+      "normalStatus": 200,
+      "rows": [
+        {
+          "token": "OAI-SearchBot",
+          "status": 200,
+          "challenge": false,
+          "error": null
+        },
+        {
+          "token": "ChatGPT-User",
+          "status": 200,
+          "challenge": false,
+          "error": null
+        },
+        {
+          "token": "Claude-SearchBot",
+          "status": 200,
+          "challenge": false,
+          "error": null
+        },
+        {
+          "token": "PerplexityBot",
+          "status": 200,
+          "challenge": false,
+          "error": null
+        }
+      ]
+    },
+    "linkSample": {
+      "checked": 20,
+      "broken": []
+    },
+    "pageWeight": {
+      "bytes": 1137959,
+      "resourcesFound": 23,
+      "resourcesMeasured": 23,
+      "note": "HTML plus scripts, stylesheets, images and preloads named in the HTML, as transferred. Excludes files loaded later by scripts or CSS (fonts, background images, lazy content)."
+    }
+  },
+  "capped": false,
+  "overall": 97,
+  "areas": {
+    "crawl": {
+      "label": "Crawl and indexing",
+      "weight": 20,
+      "score": 100,
+      "findings": 0,
+      "passes": 11
+    },
+    "onpage": {
+      "label": "Titles, meta and headings",
+      "weight": 12,
+      "score": 89,
+      "findings": 5,
+      "passes": 6
+    },
+    "schema": {
+      "label": "Structured data",
+      "weight": 10,
+      "score": 97,
+      "findings": 1,
+      "passes": 2
+    },
+    "content": {
+      "label": "Content and E-E-A-T signals",
+      "weight": 8,
+      "score": 100,
+      "findings": 0,
+      "passes": 3
+    },
+    "aeo": {
+      "label": "Answer readiness (AEO)",
+      "weight": 10,
+      "score": 98,
+      "findings": 1,
+      "passes": 3
+    },
+    "geo": {
+      "label": "AI search readiness (GEO)",
+      "weight": 15,
+      "score": 97,
+      "findings": 1,
+      "passes": 5
+    },
+    "perf": {
+      "label": "Speed and page weight",
+      "weight": 10,
+      "score": 95,
+      "findings": 1,
+      "passes": 5
+    },
+    "images": {
+      "label": "Images",
+      "weight": 5,
+      "score": 100,
+      "findings": 0,
+      "passes": 2
+    },
+    "links": {
+      "label": "Links",
+      "weight": 7,
+      "score": 100,
+      "findings": 0,
+      "passes": 3
+    },
+    "intl": {
+      "label": "International (hreflang)",
+      "weight": 3,
+      "score": null,
+      "findings": 0,
+      "passes": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "perf.image-dimensions",
+      "area": "perf",
+      "severity": "medium",
+      "title": "7 image(s) without width and height",
+      "detail": "/_next/image/?url=%2Fportfolio%2Fstore-manager.png&w=3840&q=75, /_next/image/?url=%2Fportfolio%2Fstore-manager.png&w=3840&q=75, /_next/image/?url=%2Fportfolio%2Fangels-world.webp&w=3840&q=75",
+      "fix": "Set width and height attributes (or CSS aspect-ratio) so the layout does not shift as images load (CLS).",
+      "skill": "core-web-vitals",
+      "pages": [
+        "https://aymeetech.com/"
+      ]
+    },
+    {
+      "id": "geo.llms-txt",
+      "area": "geo",
+      "severity": "low",
+      "title": "llms.txt has no markdown link lists",
+      "detail": "No markdown links to pages. Sections without a link list: Company, Services, How We Work, Key Pages, Service Pages, Blog Categories, Frequently Asked Questions, Social Profiles, RSS Feed.",
+      "fix": "Serve a markdown file at /llms.txt: \"# Name\", a \"> summary\" line, then \"## Section\" headings with \"- [Page](url): note\" lists. Run scripts/llms-txt.mjs to draft one.",
+      "skill": "llms-txt",
+      "pages": [],
+      "site": true
+    },
+    {
+      "id": "onpage.open-graph",
+      "area": "onpage",
+      "severity": "low",
+      "title": "Open Graph tags missing: og:image",
+      "detail": "",
+      "fix": "Add the missing og: tags so shared links show a proper title, description and image.",
+      "skill": "open-graph-social-previews",
+      "pages": [
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "onpage.title",
+      "area": "onpage",
+      "severity": "low",
+      "title": "Title may be cut off in results (68 characters)",
+      "detail": "Product Photography for Malaysian E-Commerce | Aymeetech | Aymeetech",
+      "fix": "Put the important words first and trim toward 60 characters (heuristic).",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "onpage.meta-description",
+      "area": "onpage",
+      "severity": "low",
+      "title": "Meta description may be cut off (164 characters)",
+      "detail": "Professional product photography for Malaysian e-commerce businesses. Shopee, Lazada, and catalog-ready images at rates below KL studio prices. Delivered digitally.",
+      "fix": "Lead with the key point and trim toward 160 characters (heuristic).",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/"
+      ]
+    },
+    {
+      "id": "onpage.title",
+      "area": "onpage",
+      "severity": "low",
+      "title": "The title repeats a segment",
+      "detail": "Product Photography for Malaysian E-Commerce | Aymeetech | Aymeetech",
+      "fix": "\"aymeetech\" appears twice, usually because both the page and the site template add the brand. Remove one.",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://aymeetech.com/product-photography-malaysia/"
+      ]
+    },
+    {
+      "id": "onpage.heading-order",
+      "area": "onpage",
+      "severity": "low",
+      "title": "Heading levels skip (1x)",
+      "detail": "H1 -> H3 (\"Platform Engineering in 2026: What It Is\")",
+      "fix": "Go one level at a time (H2 then H3) so the outline reads as a table of contents.",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://aymeetech.com/blog/category/software-development/"
+      ]
+    },
+    {
+      "id": "schema.fields",
+      "area": "schema",
+      "severity": "low",
+      "title": "Structured data is missing recommended fields",
+      "detail": "WebSite: alternateName",
+      "fix": "Add recommended properties where the page has the information.",
+      "skill": "structured-data-by-page-type",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "aeo.question-headings",
+      "area": "aeo",
+      "severity": "low",
+      "title": "No question-style headings",
+      "detail": "Answer features match questions. Pages that phrase sections the way people ask are easier to quote.",
+      "fix": "Where it fits the page, phrase some H2 or H3 headings as the real questions visitors ask, and answer each directly below.",
+      "skill": "answer-ready-blocks",
+      "pages": [
+        "https://aymeetech.com/"
+      ]
+    },
+    {
+      "id": "geo.training-bots",
+      "area": "geo",
+      "severity": "info",
+      "title": "No AI training opt-outs in robots.txt",
+      "detail": "Allowing or blocking training crawlers is a business choice; it does not affect normal search results.",
+      "fix": "Decide on a policy and run scripts/ai-crawlers.mjs --policy search-only (or open, closed) to draft the rules.",
+      "skill": "robots-txt-ai-crawlers",
+      "pages": [],
+      "site": true
+    },
+    {
+      "id": "aeo.faq",
+      "area": "aeo",
+      "severity": "info",
+      "title": "FAQPage markup no longer earns a Google rich result",
+      "detail": "Google stopped showing FAQ rich results on 2026-05-07.",
+      "fix": "Keep it only if the content is visible and other consumers use it; do not expect a rich result in Google.",
+      "skill": "faq-and-howto",
+      "pages": [
+        "https://aymeetech.com/product-photography-malaysia/"
+      ]
+    }
+  ],
+  "passes": [
+    {
+      "id": "crawl.robots-file",
+      "area": "crawl",
+      "title": "robots.txt found and parses cleanly",
+      "pages": []
+    },
+    {
+      "id": "crawl.sitemap",
+      "area": "crawl",
+      "title": "Sitemap lists 305 URL(s)",
+      "pages": []
+    },
+    {
+      "id": "crawl.https",
+      "area": "crawl",
+      "title": "http:// redirects to https://",
+      "pages": []
+    },
+    {
+      "id": "crawl.host",
+      "area": "crawl",
+      "title": "www.aymeetech.com redirects to aymeetech.com",
+      "pages": []
+    },
+    {
+      "id": "geo.ai-bots-blocked",
+      "area": "geo",
+      "title": "AI search and answer crawlers are allowed for the start page",
+      "pages": []
+    },
+    {
+      "id": "geo.bot-response",
+      "area": "geo",
+      "title": "AI crawler user agents get the same 200 response",
+      "pages": []
+    },
+    {
+      "id": "links.broken",
+      "area": "links",
+      "title": "20 sampled internal links all work",
+      "pages": []
+    },
+    {
+      "id": "perf.page-weight",
+      "area": "perf",
+      "title": "Page weight about 1111 KB from 23 measured resources (estimate)",
+      "pages": []
+    },
+    {
+      "id": "onpage.duplicate-title",
+      "area": "onpage",
+      "title": "Every audited page has its own title",
+      "pages": []
+    },
+    {
+      "id": "onpage.duplicate-description",
+      "area": "onpage",
+      "title": "Every audited page has its own meta description",
+      "pages": []
+    },
+    {
+      "id": "crawl.status",
+      "area": "crawl",
+      "title": "Page answers 200 OK",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "crawl.redirects",
+      "area": "crawl",
+      "title": "No redirects",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "crawl.https",
+      "area": "crawl",
+      "title": "Served over HTTPS",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "crawl.noindex",
+      "area": "crawl",
+      "title": "Indexable (no noindex in meta robots or X-Robots-Tag)",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "crawl.lang",
+      "area": "crawl",
+      "title": "html lang=\"en\"",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "crawl.canonical",
+      "area": "crawl",
+      "title": "Self-referencing absolute canonical",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "onpage.h1",
+      "area": "onpage",
+      "title": "One H1 with text",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "onpage.viewport",
+      "area": "onpage",
+      "title": "Viewport meta present",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "onpage.charset",
+      "area": "onpage",
+      "title": "Character set declared",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "onpage.twitter-card",
+      "area": "onpage",
+      "title": "twitter:card=\"summary_large_image\"",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "schema.none",
+      "area": "schema",
+      "title": "3 JSON-LD block(s): WebSite, SearchAction, Organization, LocalBusiness, ImageObject, Place, Country, PostalAddress, GeoCoordinates, ContactPoint, OpeningHoursSpecification, QuantitativeValue, OfferCatalog, Offer, Service, AggregateRating, WebPage, SpeakableSpecification, BreadcrumbList, ListItem",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "schema.parse-error",
+      "area": "schema",
+      "title": "All JSON-LD blocks parse",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "content.thin",
+      "area": "content",
+      "title": "1421 words of text in the HTML",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "aeo.lists-tables",
+      "area": "aeo",
+      "title": "24 list(s), 0 table(s)",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "aeo.snippet-controls",
+      "area": "aeo",
+      "title": "No snippet restrictions in robots directives",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "geo.entity",
+      "area": "geo",
+      "title": "Organization entity with name, url and sameAs",
+      "pages": [
+        "https://aymeetech.com/"
+      ]
+    },
+    {
+      "id": "geo.name-consistency",
+      "area": "geo",
+      "title": "Site name is consistent across og:site_name and structured data",
+      "pages": [
+        "https://aymeetech.com/"
+      ]
+    },
+    {
+      "id": "geo.js-dependence",
+      "area": "geo",
+      "title": "Main text is present in the raw HTML",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "perf.ttfb",
+      "area": "perf",
+      "title": "249 ms to first byte (one sample)",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "perf.html-size",
+      "area": "perf",
+      "title": "HTML is 295 KB",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "perf.compression",
+      "area": "perf",
+      "title": "HTML compressed (br)",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "perf.render-blocking",
+      "area": "perf",
+      "title": "No render-blocking external scripts in the <head>",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "images.alt",
+      "area": "images",
+      "title": "All 10 images have an alt attribute (1 empty, treated as decorative)",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "images.formats",
+      "area": "images",
+      "title": "Modern formats or an image CDN in use, or few raster images",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "links.internal-count",
+      "area": "links",
+      "title": "107 internal and 5 external links",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "links.empty-anchor",
+      "area": "links",
+      "title": "Links have descriptive text",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "crawl.robots-blocked",
+      "area": "crawl",
+      "title": "robots.txt allows Googlebot and Bingbot",
+      "pages": [
+        "https://aymeetech.com/",
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "aeo.answer-blocks",
+      "area": "aeo",
+      "title": "1 question heading(s) followed by a short answer paragraph",
+      "pages": [
+        "https://aymeetech.com/product-photography-malaysia/",
+        "https://aymeetech.com/blog/category/software-development/",
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "content.author",
+      "area": "content",
+      "title": "Author signal found",
+      "pages": [
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    },
+    {
+      "id": "content.dates",
+      "area": "content",
+      "title": "Date signal found",
+      "pages": [
+        "https://aymeetech.com/2026/12/25/internal-linking-strategy-guide/",
+        "https://aymeetech.com/2026/10/16/design-system-creation-guide/"
+      ]
+    }
+  ],
+  "limits": [
+    "Real rankings, impressions and clicks (use Google Search Console and Bing Webmaster Tools).",
+    "Field Core Web Vitals (LCP, INP, CLS from real users). The speed checks here are one lab sample and HTML hints; use PageSpeed Insights or the Chrome UX Report for field data.",
+    "Content that JavaScript adds after load. The script reads the HTML the server sends, which is also what many AI crawlers are reported to read.",
+    "Whether any AI system actually cites the site. Track that with dated manual checks and referral traffic in analytics.",
+    "Backlinks, search volume, competitors and search intent.",
+    "Whether structured data is eligible for a rich result in a given search. Confirm with the Rich Results Test.",
+    "How a firewall or CDN treats real crawlers. The bot-response test sends the crawler token from this machine's IP; real crawlers come from their own verified IPs."
+  ],
+  "scoring": "Each area starts at 100 and loses points per finding: critical 35, high 18, medium 8, low 3, info 0. A page-level finding counts in full when it affects every audited page and half when it affects one. The overall score is the weighted average of the areas that were checked, capped at 40 while a critical crawl or indexing problem (an error status, noindex, a robots.txt block or a redirect failure) remains. It summarises this script's checks; it does not predict rankings or AI citations."
+}

@@ -1,0 +1,531 @@
+{
+  "tool": "seo-aeo-geo-audit",
+  "version": "1.0.0",
+  "auditedAt": "2026-12-31T10:04:40.169Z",
+  "input": "https://shop.example.com/products/widget",
+  "mode": "local-html",
+  "pages": [
+    {
+      "url": "https://shop.example.com/products/widget",
+      "requestedUrl": "https://shop.example.com/products/widget",
+      "status": 200,
+      "redirects": 0,
+      "ttfbMs": null,
+      "htmlKB": 1,
+      "title": "Home",
+      "titleLength": 4,
+      "description": null,
+      "descriptionLength": 0,
+      "h1": [
+        "Welcome",
+        "Our shop"
+      ],
+      "words": 23,
+      "canonical": "https://other.example.net/page",
+      "lang": null,
+      "jsonldTypes": [
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Product"
+      ],
+      "images": 4,
+      "imagesMissingAlt": 3,
+      "internalLinks": 2,
+      "externalLinks": 1,
+      "hreflang": 0,
+      "questionHeadings": 0,
+      "findings": 29
+    }
+  ],
+  "site": {},
+  "capped": true,
+  "overall": 40,
+  "areas": {
+    "crawl": {
+      "label": "Crawl and indexing",
+      "weight": 20,
+      "score": 44,
+      "findings": 3,
+      "passes": 3
+    },
+    "onpage": {
+      "label": "Titles, meta and headings",
+      "weight": 12,
+      "score": 48,
+      "findings": 9,
+      "passes": 0
+    },
+    "schema": {
+      "label": "Structured data",
+      "weight": 10,
+      "score": 52,
+      "findings": 6,
+      "passes": 1
+    },
+    "content": {
+      "label": "Content and E-E-A-T signals",
+      "weight": 8,
+      "score": 92,
+      "findings": 1,
+      "passes": 0
+    },
+    "aeo": {
+      "label": "Answer readiness (AEO)",
+      "weight": 10,
+      "score": 79,
+      "findings": 2,
+      "passes": 0
+    },
+    "geo": {
+      "label": "AI search readiness (GEO)",
+      "weight": 15,
+      "score": null,
+      "findings": 0,
+      "passes": 0
+    },
+    "perf": {
+      "label": "Speed and page weight",
+      "weight": 10,
+      "score": 84,
+      "findings": 2,
+      "passes": 1
+    },
+    "images": {
+      "label": "Images",
+      "weight": 5,
+      "score": 89,
+      "findings": 2,
+      "passes": 0
+    },
+    "links": {
+      "label": "Links",
+      "weight": 7,
+      "score": 88,
+      "findings": 4,
+      "passes": 0
+    },
+    "intl": {
+      "label": "International (hreflang)",
+      "weight": 3,
+      "score": null,
+      "findings": 0,
+      "passes": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "crawl.noindex",
+      "area": "crawl",
+      "severity": "critical",
+      "title": "Page tells search engines not to index it (noindex)",
+      "detail": "meta robots: noindex, nosnippet; X-Robots-Tag: none",
+      "fix": "Remove noindex if this page should appear in search. Check CMS \"discourage search engines\" settings and staging flags left on after launch.",
+      "skill": "technical-crawl-indexing",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "crawl.canonical",
+      "area": "crawl",
+      "severity": "high",
+      "title": "Canonical points to another host",
+      "detail": "https://other.example.net/page",
+      "fix": "Point the canonical at this site unless the page really is a copy of the other site's page.",
+      "skill": "canonical-tags",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "onpage.viewport",
+      "area": "onpage",
+      "severity": "high",
+      "title": "No viewport meta tag",
+      "detail": "",
+      "fix": "Add <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> so the page works on phones.",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "schema.parse-error",
+      "area": "schema",
+      "severity": "high",
+      "title": "JSON-LD block 1 does not parse",
+      "detail": "Expected double-quoted property name in JSON at position 67 (line 1 column 68)",
+      "fix": "Fix the JSON syntax (trailing commas, unescaped quotes, HTML inside the script). Search engines skip a block that does not parse.",
+      "skill": "structured-data-by-page-type",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "aeo.snippet-controls",
+      "area": "aeo",
+      "severity": "high",
+      "title": "nosnippet or max-snippet:0 blocks text snippets",
+      "detail": "noindex, nosnippet",
+      "fix": "Remove nosnippet / max-snippet:0 unless you mean to stop search engines quoting this page in snippets and AI answers.",
+      "skill": "answer-ready-blocks",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "onpage.title",
+      "area": "onpage",
+      "severity": "medium",
+      "title": "2 <title> elements",
+      "detail": "",
+      "fix": "Keep one <title> in the <head>; SVG titles do not count.",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "onpage.meta-description",
+      "area": "onpage",
+      "severity": "medium",
+      "title": "No meta description",
+      "detail": "",
+      "fix": "Add <meta name=\"description\" content=\"...\"> that summarises the page in one or two sentences. Search engines may use it as the snippet.",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "schema.context",
+      "area": "schema",
+      "severity": "medium",
+      "title": "1 JSON-LD block(s) without a schema.org @context",
+      "detail": "",
+      "fix": "Start each block with \"@context\": \"https://schema.org\".",
+      "skill": "structured-data-by-page-type",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "schema.fields",
+      "area": "schema",
+      "severity": "medium",
+      "title": "Structured data is missing required fields",
+      "detail": "Product: offers or review or aggregateRating",
+      "fix": "Add the missing properties with values that are visible on the page, or remove markup for things the page does not show. Required here means required for that rich result in Google's docs.",
+      "skill": "structured-data-by-page-type",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "schema.faq-not-visible",
+      "area": "schema",
+      "severity": "medium",
+      "title": "1 FAQ question(s) in markup not found in the page text",
+      "detail": "Is this question hidden from visitors?",
+      "fix": "Structured data must describe visible content. Show the questions on the page or remove them from the markup.",
+      "skill": "faq-and-howto",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "perf.render-blocking",
+      "area": "perf",
+      "severity": "medium",
+      "title": "3 render-blocking script(s) in the <head>",
+      "detail": "https://cdn.example.net/jquery.js, /tracking.js, /widgets.js",
+      "fix": "Add defer (or async for independent scripts), or move them to the end of the body.",
+      "skill": "core-web-vitals",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "perf.image-dimensions",
+      "area": "perf",
+      "severity": "medium",
+      "title": "4 image(s) without width and height",
+      "detail": "/a.jpg, /b.png, /c.jpg",
+      "fix": "Set width and height attributes (or CSS aspect-ratio) so the layout does not shift as images load (CLS).",
+      "skill": "core-web-vitals",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "content.thin",
+      "area": "content",
+      "severity": "medium",
+      "title": "Very little text in the HTML (23 words)",
+      "detail": "Word count is not a ranking factor, but a page needs enough text to answer the question it targets, and AI answers can only quote text they can read.",
+      "fix": "Add the facts, steps and answers a visitor needs. If the text is built by JavaScript, see geo.js-dependence.",
+      "skill": "content-quality-eeat",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "images.alt",
+      "area": "images",
+      "severity": "medium",
+      "title": "3 of 4 images have no alt attribute",
+      "detail": "/a.jpg, /b.png, /icon.png",
+      "fix": "Add alt text that says what the image shows; use alt=\"\" for purely decorative images.",
+      "skill": "image-seo",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "crawl.lang",
+      "area": "crawl",
+      "severity": "low",
+      "title": "No lang attribute on <html>",
+      "detail": "",
+      "fix": "Add lang, for example <html lang=\"en\">. It helps screen readers and translation tools.",
+      "skill": "technical-crawl-indexing",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "onpage.title",
+      "area": "onpage",
+      "severity": "low",
+      "title": "Title is short (4 characters)",
+      "detail": "Home",
+      "fix": "Say what the page is and who it is for; roughly 30 to 60 characters is a common range (heuristic, Google truncates by pixel width).",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "onpage.h1",
+      "area": "onpage",
+      "severity": "low",
+      "title": "2 H1 headings",
+      "detail": "Welcome | Our shop",
+      "fix": "Use one H1 for the main topic and H2 for sections. Several H1s are allowed in HTML but blur the main topic.",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "onpage.heading-order",
+      "area": "onpage",
+      "severity": "low",
+      "title": "Heading levels skip (1x)",
+      "detail": "H1 -> H4 (\"Latest news\")",
+      "fix": "Go one level at a time (H2 then H3) so the outline reads as a table of contents.",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "onpage.charset",
+      "area": "onpage",
+      "severity": "low",
+      "title": "No character set declared",
+      "detail": "",
+      "fix": "Add <meta charset=\"utf-8\"> as the first element in the <head>.",
+      "skill": "titles-meta-and-headings",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "onpage.open-graph",
+      "area": "onpage",
+      "severity": "low",
+      "title": "Open Graph tags missing: og:title, og:description, og:image, og:url",
+      "detail": "",
+      "fix": "Add the missing og: tags so shared links show a proper title, description and image.",
+      "skill": "open-graph-social-previews",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "onpage.twitter-card",
+      "area": "onpage",
+      "severity": "low",
+      "title": "No twitter:card meta tag",
+      "detail": "",
+      "fix": "Add <meta name=\"twitter:card\" content=\"summary_large_image\"> for a large preview on X.",
+      "skill": "open-graph-social-previews",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "schema.fields",
+      "area": "schema",
+      "severity": "low",
+      "title": "Structured data is missing recommended fields",
+      "detail": "Product: image, description, brand, sku",
+      "fix": "Add recommended properties where the page has the information.",
+      "skill": "structured-data-by-page-type",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "schema.breadcrumb",
+      "area": "schema",
+      "severity": "low",
+      "title": "No BreadcrumbList on a deeper page",
+      "detail": "",
+      "fix": "Add visible breadcrumbs and matching BreadcrumbList JSON-LD (Google shows breadcrumb rich results on desktop).",
+      "skill": "structured-data-by-page-type",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "aeo.question-headings",
+      "area": "aeo",
+      "severity": "low",
+      "title": "No question-style headings",
+      "detail": "Answer features match questions. Pages that phrase sections the way people ask are easier to quote.",
+      "fix": "Where it fits the page, phrase some H2 or H3 headings as the real questions visitors ask, and answer each directly below.",
+      "skill": "answer-ready-blocks",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "links.internal-count",
+      "area": "links",
+      "severity": "low",
+      "title": "Only 2 internal link(s) in the HTML",
+      "detail": "",
+      "fix": "Link to your key pages with normal <a href> links in the navigation and the text. Links added only by JavaScript click handlers are not crawled.",
+      "skill": "internal-linking",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "links.empty-anchor",
+      "area": "links",
+      "severity": "low",
+      "title": "1 link(s) with no text or label",
+      "detail": "/x",
+      "fix": "Give icon links an aria-label or alt text on the image inside, so the link says where it goes.",
+      "skill": "internal-linking",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "links.generic-anchor",
+      "area": "links",
+      "severity": "low",
+      "title": "1 link(s) with generic text like \"read more\"",
+      "detail": "click here",
+      "fix": "Use anchor text that names the target (\"pricing for teams\", not \"click here\").",
+      "skill": "internal-linking",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "links.insecure",
+      "area": "links",
+      "severity": "low",
+      "title": "1 link(s) to http:// URLs",
+      "detail": "http://insecure.example.org/",
+      "fix": "Link to https:// versions where they exist.",
+      "skill": "internal-linking",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "images.formats",
+      "area": "images",
+      "severity": "low",
+      "title": "4 JPEG/PNG/GIF images and no WebP or AVIF",
+      "detail": "",
+      "fix": "Serve WebP or AVIF (with <picture> fallbacks if needed); they are usually much smaller.",
+      "skill": "image-seo",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "aeo.faq",
+      "area": "aeo",
+      "severity": "info",
+      "title": "FAQPage markup no longer earns a Google rich result",
+      "detail": "Google stopped showing FAQ rich results on 2026-05-07.",
+      "fix": "Keep it only if the content is visible and other consumers use it; do not expect a rich result in Google.",
+      "skill": "faq-and-howto",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    }
+  ],
+  "passes": [
+    {
+      "id": "crawl.status",
+      "area": "crawl",
+      "title": "Page answers 200 OK",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "crawl.redirects",
+      "area": "crawl",
+      "title": "No redirects",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "crawl.https",
+      "area": "crawl",
+      "title": "Served over HTTPS",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "schema.none",
+      "area": "schema",
+      "title": "3 JSON-LD block(s): FAQPage, Question, Answer, Product",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    },
+    {
+      "id": "perf.html-size",
+      "area": "perf",
+      "title": "HTML is 1 KB",
+      "pages": [
+        "https://shop.example.com/products/widget"
+      ]
+    }
+  ],
+  "limits": [
+    "Local HTML mode: robots.txt, sitemaps, llms.txt, redirects, links and response tests were skipped.",
+    "Real rankings, impressions and clicks (use Google Search Console and Bing Webmaster Tools).",
+    "Field Core Web Vitals (LCP, INP, CLS from real users). The speed checks here are one lab sample and HTML hints; use PageSpeed Insights or the Chrome UX Report for field data.",
+    "Content that JavaScript adds after load. The script reads the HTML the server sends, which is also what many AI crawlers are reported to read.",
+    "Whether any AI system actually cites the site. Track that with dated manual checks and referral traffic in analytics.",
+    "Backlinks, search volume, competitors and search intent.",
+    "Whether structured data is eligible for a rich result in a given search. Confirm with the Rich Results Test.",
+    "How a firewall or CDN treats real crawlers. The bot-response test sends the crawler token from this machine's IP; real crawlers come from their own verified IPs."
+  ],
+  "scoring": "Each area starts at 100 and loses points per finding: critical 35, high 18, medium 8, low 3, info 0. A page-level finding counts in full when it affects every audited page and half when it affects one. The overall score is the weighted average of the areas that were checked, capped at 40 while a critical crawl or indexing problem (an error status, noindex, a robots.txt block or a redirect failure) remains. It summarises this script's checks; it does not predict rankings or AI citations."
+}

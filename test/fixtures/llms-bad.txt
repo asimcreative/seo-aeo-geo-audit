@@ -1,0 +1,6 @@
+Example Bakery
+
+We bake bread.
+
+## Links
+https://bakery.example.com/breads/
