@@ -10,6 +10,10 @@ The mechanical checks run in plain Node.js scripts with no dependencies and no A
 
 **[Website](https://asimcreative.github.io/seo-aeo-geo-audit/)** · **[Sample reports](examples/)** · **[All skills](#all-26-skills)**
 
+[![Watch the demo video](docs/poster.png)](https://asimcreative.github.io/seo-aeo-geo-audit/docs/demo.mp4)
+
+**[Watch the demo video](https://asimcreative.github.io/seo-aeo-geo-audit/docs/demo.mp4)** (57 seconds, no sound, with subtitles)
+
 ## Install
 
 In Claude Code, add the marketplace once, then install the plugin:
