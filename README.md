@@ -14,6 +14,8 @@ The mechanical checks run in plain Node.js scripts with no dependencies and no A
 
 **[Watch the demo video](https://asimcreative.github.io/seo-aeo-geo-audit/docs/demo.mp4)** (57 seconds, no sound, with subtitles)
 
+If the audit helps your site, a ⭐ star on GitHub helps other people find it.
+
 ## Install
 
 In Claude Code, add the marketplace once, then install the plugin:
